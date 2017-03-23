@@ -1,5 +1,3 @@
-# Running MiniRuthen
-
 MiniRuthen is a Python 3 script, and can be run with `python3 mini_ruthen.py --help` to get a listing of all the flags that are available.
 
 ## Basic Usage
