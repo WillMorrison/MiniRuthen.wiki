@@ -6,7 +6,7 @@ MiniRuthen is a Python 3 script, and can be run with `python3 mini_ruthen.py --h
 
 To perform a single run of the model with a given strategy, run `python3 mini_ruthen.py <strategy parameters>` with the flags set appropriately. For example, to run the model with a savings rate of 0.2 and the other strategy parameters at their default values, you would use `python3 mini_ruthen.py --savings_rate=0.2`.
 
-There are 13 strategy parameters:
+There are 12 strategy parameters:
 * `--planned_retirement_age`
 * `--savings_threshold`
 * `--savings_rate`
@@ -19,7 +19,6 @@ There are 13 strategy parameters:
 * `--initial_cd_fraction`
 * `--drawdown_preferred_rrsp_fraction`
 * `--drawdown_preferred_tfsa_fraction`
-* `--reinvestment_preference_tfsa_fraction`
 
 ### Other Flags
 
