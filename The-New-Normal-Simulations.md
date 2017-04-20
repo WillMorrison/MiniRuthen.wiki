@@ -1,4 +1,4 @@
-This page describes the various runs to be done 
+This page describes the various runs to be done for The New Normal paper being presented in Turin.
 
 # Branches
 
@@ -13,5 +13,14 @@ There will be three runs done for this, of one million lifetimes each. The `cons
 
 ```shell
 git checkout <branch>
-python3 mini_ruthen.py @consumption_validation.args @earth.args > consumption_validation_<branch>.csv
+python3 mini_ruthen.py @consumption_validation.args @earth.args > results/consumption_validation_<branch>.csv
+```
+
+# Optimizations
+
+There are up to 24 sets of optimizations, each of 25 runs. These are made up of the combinations of 4 fitness functions, 3 earnings levels, and 2 return rates. Priority is given to doing the 8 sets of 25 runs at YMPE earnings level.
+
+```shell
+git checkout <branch>
+for ff in earth air fire water; do for i in $(seq 1 25); do python3 mini_ruthen.py @optimize.args @${ff}.args > results/opt_<branch>_${ff}_${i}.csv; done; done
 ```
