@@ -12,7 +12,7 @@ To capture the changes to economic parameters in `world.py` and allow easy switc
 There will be three runs done for this, of one million lifetimes each. The `consumption_validation.args` file has been set up in each branch for this purpose. The Earth fitness function will be used.
 
 ```shell
-git checkout <branch>
+git checkout <branch> # e.g. git checkout ympe
 python3 mini_ruthen.py @consumption_validation.args @earth.args > results/consumption_validation_<branch>.csv
 ```
 
@@ -21,6 +21,6 @@ python3 mini_ruthen.py @consumption_validation.args @earth.args > results/consum
 There are up to 24 sets of optimizations, each of 25 runs. These are made up of the combinations of 4 fitness functions, 3 earnings levels, and 2 return rates. Priority is given to doing the 8 sets of 25 runs at YMPE earnings level.
 
 ```shell
-git checkout <branch>
+git checkout <branch> # e.g. git checkout ympe
 for ff in earth air fire water; do for i in $(seq 1 25); do python3 mini_ruthen.py @optimize.args @${ff}.args > results/opt_<branch>_${ff}_${i}.csv; done; done
 ```
