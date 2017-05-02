@@ -6,6 +6,9 @@ To capture the changes to economic parameters in `world.py` and allow easy switc
  - `ympe`: Earnings capacity is YMPE, return rate is 5%
  - `halfympe`: Earnings capacity is YMPE/2, return rate is 5%
  - `twiceympe`: Earnings capacity is YMPE*2, return rate is 5%
+ - `ympe_newnormal`: Earnings capacity is YMPE, return rate is 2.5%
+ - `halfympe_newnormal`: Earnings capacity is YMPE/2, return rate is 2.5%
+ - `twiceympe_newnormal`: Earnings capacity is YMPE*2, return rate is 2.5%
 
 # Consumption Validation
 
