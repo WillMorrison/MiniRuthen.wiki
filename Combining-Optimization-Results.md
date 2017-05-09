@@ -1,4 +1,6 @@
-To create the figures required for the New Normal paper, outputs from multiple optimization runs need to be combined together. To make this easier, there are two scripts, `combine.py` and `combine_baw.py`. The following commands demonstrate their use, assuming the file naming conventions are followed.
+To create the figures required for the New Normal paper, outputs from multiple optimization runs need to be combined together. To make this easier, there are three scripts, `combine.py`, `combine_baw.py`, and `combine_tables.py`. The following commands demonstrate their use, assuming the file naming conventions are followed.
+
+Before running these scripts, switch to the master branch, and download and extract a fresh copy of the results from Drive. Replace `results/` where it appears in the commands below with the path to the extracted results.
 
 # Figure 3
 The fitness histogram for Earth at YMPE.
@@ -27,4 +29,11 @@ Twinned histogram of savings fractions. Creating this figure will require some a
 ```shell
 python3 combine.py --extract_strategies --transpose results/opt_ympe_earth* > results/fig6a.csv
 python3 combine.py --extract_strategies --transpose results/opt_ympe_newnormal_earth* > results/fig6b.csv
+```
+
+# Table 1 and Appendix D Tables
+This creates a table that, with some rearranging and filtering of rows, can be used to fill out Table 1, all the tables in appendix D, and the tables in the slide deck. It requires that the file naming convention is followed, but is resilient against missing files.
+
+```shell
+python3 combine_tables.py results/ > results/tables.csv
 ```
